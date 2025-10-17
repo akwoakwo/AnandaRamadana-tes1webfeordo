@@ -1,61 +1,69 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🌐 Tes Frontend Developer – ORDO  
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+![Website Preview](public/assets/preview/preview.png)
 
-## About Laravel
+Proyek ini dibangun menggunakan **Laravel 12** sebagai framework utama dengan fokus pada **implementasi desain dari Figma** serta **optimasi tampilan untuk resolusi 1440px dan 1920px**.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## 🚀 Tech Stack
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- **Framework:** Laravel 12  
+- **Frontend:** Blade Template Engine, SCSS  
+- **Styling:** Custom SCSS + Responsive Design  
+- **Build Tools:** Laravel Mix / Vite  
+- **Version Control:** Git & GitHub  
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 🧩 Fitur Utama
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+- Tampilan **modern dan clean** sesuai desain Figma  
+- **Responsive layout** yang dioptimasi untuk resolusi:
+  - 1440px (desktop standar)
+  - 1920px (layar lebar)
+- Struktur kode yang **modular dan mudah dikembangkan**
+- Menggunakan **_mixin.scss** untuk mengatur breakpoints custom
+- Setiap section telah dibuat sesuai dengan ketentuan dan detail visual di Figma
+- Penambahan **efek gradasi blur lingkaran warna** sebagai elemen dekoratif di background
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## 🗂️ Struktur Folder
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+project-root/
+├── app/
+├── bootstrap/
+├── config/
+├── public/
+│ ├── assets/ # Berisi file CSS, JS, dan gambar
+│ └── assets/preview/ # Berisi screenshot tampilan website
+├── resources/
+│ ├── views/ # Blade templates
+│ ├── sass/ # File SCSS termasuk _mixin.scss
+│ └── js/
+├── routes/
+│ └── web.php
+├── .env
+├── package.json
+├── vite.config.js / webpack.mix.js
+└── README.md
 
-### Premium Partners
+---
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+## 🎯 Bagian Tersulit
 
-## Contributing
+Bagian tersulit dalam proses pembangunan website ini bagi saya yaitu menyesuaikan ketentuan terkait persamaan jarak dengan desain Figma.
+Jika ukuran dan jarak antar elemen benar - benar disamakan dengan Figma, maka tampilan di browser akan terlihat terlalu renggang dan tidak proporsional. Oleh karena itu, diperlukan penyesuaian ulang ukuran dan jarak antar elemen agar lebih presisi ketika diterapkan dalam bentuk website sebenarnya.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Selain itu, tantangan lain terdapat pada penerapan efek floating image di beberapa section yang digunakan untuk mempercantik tampilan.
+Pada bagian ini memerlukan perhatian khusus pada posisi, serta keseimbangan visual antar elemen agar tidak mengganggu fokus utama pengguna.
 
-## Code of Conduct
+---
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## 🌟 Penilaian Pribadi
 
-## Security Vulnerabilities
+Secara keseluruhan, saya merasa sangat puas terhadap hasil akhir website ini. Website mampu menampilkan desain yang sesuai dengan Figma baik dari struktur, pemilihan warna, tata letak, hingga ukuran elemen. Meskipun terdapat improvisasi kecil pada jarak antar elemen, hasil akhirnya tetap terlihat presisi dan nyaman dilihat.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Selain itu, penulisan kode yang rapi dan terstruktur membuat proyek ini mudah untuk dikembangkan lebih lanjut, sekaligus memberikan kepuasan tersendiri terhadap hasil akhir yang dicapai.
 
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
