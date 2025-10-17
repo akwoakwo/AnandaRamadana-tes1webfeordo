@@ -1,0 +1,343 @@
+.footer {
+    width: full;
+    height: 1100px;
+    top: 1410px;
+    background-color: #161c28;
+    opacity: 1;
+    margin: 0 auto;
+    padding: 100px 0;
+    position: relative;
+
+    &__wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        width: 1180px;
+        margin: 0 auto;
+        gap: 60px;
+    }
+
+    // Bagian 1 Kiri Atas
+    &__left {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    &__title {
+        font-family: $font-main;
+        font-weight: 600;
+        font-size: 50px;
+        line-height: 100%;
+        color: $white;
+    }
+
+    &__desc {
+        font-family: $font-main;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 30px;
+        color: $gray;
+        max-width: 520px;
+    }
+
+    &__quote {
+        width: 45px;
+        margin: 20px 0;
+    }
+
+    &__avatars {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    &__avatar {
+        width: 66px;
+        height: 66px;
+        border-radius: 50%;
+        border: 2px solid $white;
+        object-fit: cover;
+    }
+
+    &__play {
+        background-color: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        i {
+            color: $white;
+            font-size: 18px;
+        }
+    }
+
+    // Bagian 2 Kanan Atas
+    &__right {
+        width: 50%;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    &__form-box {
+        width: 612px;
+        height: 588px;
+        background: #222938;
+        border-radius: 20px;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    &__form-img {
+        width: 72px;
+        max-width: 500px;
+        margin-bottom: 20px;
+    }
+
+    &__form-title {
+        font-family: $font-main;
+        font-weight: 500;
+        font-size: 30px;
+        color: $white;
+        margin-bottom: 20px;
+    }
+
+    &__form {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    &__label {
+        font-family: $font-main;
+        font-weight: 500;
+        font-size: 18px;
+        color: $white;
+    }
+
+    &__input,
+    &__textarea {
+        width: 440px;
+        background-color: $white;
+        border: none;
+        border-radius: 10px;
+        padding: 15px;
+        font-family: $font-main;
+        font-size: 16px;
+        color: $black;
+    }
+
+    &__input {
+        height: 50px;
+    }
+
+    &__textarea {
+        height: 80px;
+        resize: none;
+    }
+
+    &__btn {
+        width: 440px;
+        height: 60px;
+        background-color: $green-btn;
+        border: none;
+        border-radius: 10px;
+        color: $white;
+        font-family: $font-main;
+        font-weight: 600;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        &:hover {
+            background-color: #6bc2a1;
+        }
+    }
+
+    &__trial {
+        align-self: flex-end;
+        margin-right: 20px;
+        margin-top: 10px;
+        font-family: $font-main;
+        font-weight: 500;
+        font-size: 14px;
+        color: $gray;
+        opacity: 0.8;
+        gap: 8px;
+
+        .footer__trial-btn {
+            background: transparent;
+            border: none;
+            font-size: 14px;
+            font-weight: 500;
+            color: $white;
+            cursor: pointer;
+            transition: color 0.3s ease;
+
+            &:hover {
+                color: $green-btn;
+            }
+        }
+    }
+
+    // Bagian 3 & 4
+    &__bottom {
+        width: 1180px;
+        margin: 80px auto 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 80px;
+    }
+
+    // Bagian 3 Kiri Tengah
+    &__subscribe {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        width: 45%;
+    }
+
+    &__brand {
+        font-family: $font-main;
+        font-weight: 600;
+        font-size: 50px;
+        line-height: 30px;
+        color: $green-btn;
+    }
+
+    &__input-box {
+        width: 410px;
+        height: 60px;
+        border: 2px solid $gray;
+        border-radius: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 10px 0 25px;
+        background: transparent;
+    }
+
+    &__email-input {
+        border: none;
+        background: transparent;
+        color: $gray;
+        font-family: $font-main;
+        font-weight: 500;
+        font-size: 18px;
+        outline: none;
+        flex: 1;
+    }
+
+    &__send-btn {
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        background-color: $green-btn;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        i {
+            color: $white;
+            font-size: 18px;
+        }
+
+        &:hover {
+            background-color: #6bc2a1;
+        }
+    }
+
+    // Bagian 4 Kanan Tengah
+    &__links {
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+        width: 55%;
+    }
+
+    &__link-group {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+
+        ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding: 0;
+            margin: 0;
+
+            li {
+                font-family: $font-main;
+                font-weight: 500;
+                font-size: 18px;
+                color: $gray;
+                cursor: pointer;
+                transition: all 0.3s ease;
+
+                &:hover {
+                    color: $white;
+                }
+            }
+        }
+    }
+
+    &__link-title {
+        font-family: $font-main;
+        font-weight: 500;
+        font-size: 18px;
+        color: $white;
+        margin-bottom: 5px;
+    }
+
+    // Bagian Terakhir
+    .footer__copyright {
+        width: 1180px;
+        margin: 60px auto 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: $white;
+    }
+
+    .footer__copy-text {
+        font-family: $font-main;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 30px;
+        color: $white;
+    }
+
+    .footer__terms {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        span {
+            font-family: $font-main;
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 30px;
+            color: $white;
+        }
+    }
+
+    .footer__dot {
+        width: 4px;
+        height: 4px;
+        background-color: $gray;
+        border-radius: 50%;
+    }
+}

@@ -1,0 +1,11 @@
+@mixin screen1440 {
+    @media (min-width: 1440px) {
+        @content;
+    }
+}
+
+@mixin screen1920 {
+    @media (min-width: 1920px) {
+        @content;
+    }
+}

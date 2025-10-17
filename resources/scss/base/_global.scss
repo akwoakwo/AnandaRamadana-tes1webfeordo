@@ -1,0 +1,17 @@
+body {
+    font-family: $font-main;
+    background-color: $white;
+    color: #000;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: $max-width;
+    margin: 0 auto;
+    padding: 0 2rem;
+
+    @include screen1920 {
+        max-width: $max-width-xl;
+    }
+}

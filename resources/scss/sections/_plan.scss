@@ -1,0 +1,307 @@
+.plan {
+    width: 1180px;
+    height: 1069px;
+    top: 1210px;
+    margin: 0 auto;
+    position: relative;
+
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        // Animasi masuk
+        opacity: 0;
+        transform: translateY(40px);
+        transition: opacity 1s ease, transform 1s ease;
+
+        &.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    &__header {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    &__title {
+        font-family: $font-main;
+        font-weight: 700;
+        font-size: 50px;
+        line-height: 73px;
+        letter-spacing: 0;
+        color: $black-alt;
+        margin-bottom: 40px;
+    }
+
+    &__desc {
+        font-family: $font-main;
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 100%;
+        color: $gray;
+    }
+
+    &__tab {
+        display: flex;
+        justify-content: center;
+        background: #F9FAFB;
+        border-radius: 10px;
+        width: 340px;
+        height: 70px;
+        margin: 40px 0;
+        padding: 7px;
+        gap: 7px;
+    }
+
+    &__tab-btn {
+        width: 160px;
+        height: 56px;
+        border-radius: 10px;
+        background: transparent;
+        border: none;
+        font-family: $font-main;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 30px;
+        color: $black-alt;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        &.active {
+            background: $green-btn;
+            color: $white;
+        }
+
+        &:hover {
+            background: $white;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+            color: $green-btn;
+        }
+    }
+
+    &__cards {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+        margin-top: 40px;
+        position: relative;
+    }
+
+    &__card {
+        width: 380px;
+        height: 644px;
+        border-radius: 20px;
+        background: $white;
+        box-shadow: 0 0 15px rgba(0,0,0,0.05);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 30px;
+        position: relative;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.8s ease, transform 0.8s ease;
+
+        &.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        &.active {
+            height: 684px;
+            background-color: $green-btn;
+            transform: translateY(-20px);
+
+            .plan__circle {
+                position: absolute;
+                width: 600px;
+                height: 600px;
+                background-color: #6BC2A1;
+                border-radius: 50%;
+                top: 146px;
+                left: -113px;
+                z-index: 0;      /* di belakang konten card */
+                opacity: 1;
+                pointer-events: none; /* agar tidak mengganggu interaksi */
+                transform: translateZ(0);
+            }
+
+            .plan__card-title,
+            .plan__card-desc,
+            .plan__price-dollar,
+            .plan__price-amount {
+                color: $white;
+                z-index: 2;
+            }
+
+            .plan__save-badge,
+            .plan__benefits {
+                transform: translateY(-40px);
+                z-index: 2;
+            }
+
+            .plan__btn {
+                background-color: $green-btn;
+                color: white;
+                z-index: 2;
+
+                &:hover {
+                    background: white;
+                    color: $green-btn;
+                    border: 2px solid $green-btn;
+                }
+            }
+        }
+    }
+
+    &__save-badge {
+        background-color: #85DAB9;
+        width: 130px;
+        height: 40px;
+        border-radius: 10px;
+        color: $white;
+        font-family: $font-main;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 40px;
+        text-align: center;
+        margin-bottom: 20px;
+        position: relative;
+        z-index: 2;
+    }
+
+    &__card-title {
+        font-family: $font-main;
+        font-weight: 600;
+        font-size: 30px;
+        line-height: 100%;
+        text-align: center;
+        color: $black-alt;
+        margin-bottom: 10px;
+        position: relative;
+        z-index: 2;
+    }
+
+    &__card-desc {
+        font-family: $font-main;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 27px;
+        text-align: center;
+        color: $gray;
+        margin-bottom: 20px;
+        position: relative;
+        z-index: 2;
+    }
+
+    &__price {
+        position: relative;
+        margin-bottom: 30px;
+        z-index: 2;
+
+        &-dollar {
+            position: absolute;
+            top: 0;
+            left: -15px;
+            font-family: $font-main;
+            font-weight: 500;
+            font-size: 18px;
+            color: $gray;
+        }
+
+        &-amount {
+            font-family: $font-main;
+            font-weight: 600;
+            font-size: 50px;
+            color: $black-alt;
+            display: block;
+            text-align: center;
+        }
+    }
+
+    &__benefits {
+        background: #F9FAFB;
+        border-radius: 20px;
+        width: 100%;
+        padding: 30px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        z-index: 2;
+    }
+
+    &__list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+
+        li {
+            font-family: $font-main;
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 30px;
+            color: $black-alt;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+
+            i {
+                background-color: $green-btn;
+                width: 32px;
+                height: 32px;
+                border-radius: 50%;
+                color: $white;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-shrink: 0;
+            }
+        }
+    }
+
+    &__btn {
+        width: 260px;
+        height: 64px;
+        border-radius: 20px;
+        background: $white;
+        border: none;
+        font-family: $font-main;
+        font-weight: 600;
+        font-size: 18px;
+        color: $green-btn;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        &:hover {
+            background: $green-btn;
+            color: $white;
+        }
+    }
+
+    @include screen1920 {
+        width: 1440px;
+
+        &__title {
+            font-size: 58px;
+        }
+
+        &__desc {
+            font-size: 20px;
+        }
+
+        &__cards {
+            gap: 40px;
+        }
+    }
+}

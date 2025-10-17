@@ -1,0 +1,60 @@
+.company {
+    position: relative;
+    top: 410px;
+
+    &__container {
+        height: 146px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    &__title {
+        font-family: 'Inter', sans-serif;
+        font-weight: 700;
+        font-size: 40px;
+        line-height: 100%;
+        color: $black;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    /* Slider container */
+    &__slider {
+        width: 100%;
+        overflow: hidden;
+        position: relative;
+    }
+
+    /* Jalur bergerak logo */
+    &__track {
+        display: flex;
+        gap: 80px; // jarak antar logo
+        animation: scroll 20s linear infinite;
+        width: max-content;
+
+        img {
+            height: 50px;
+            object-fit: contain;
+            user-select: none;
+            pointer-events: none;
+            filter: grayscale(100%);
+            transition: filter 0.3s ease;
+
+            &:hover {
+                filter: grayscale(0%);
+            }
+        }
+    }
+
+    /* Animasi berjalan */
+    @keyframes scroll {
+        0% {
+            transform: translateX(0);
+        }
+        100% {
+            transform: translateX(-50%);
+        }
+    }
+}

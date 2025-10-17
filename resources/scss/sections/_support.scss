@@ -1,0 +1,180 @@
+.support {
+    width: 100%;
+    height: 541px;
+    top: 610px;
+    background: #f9f8fe;
+    display: flex;
+    position: relative;
+
+    .container {
+        width: 1440px;
+        padding: 0 1rem;
+    }
+
+    &__wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+
+        opacity: 0;
+        transform: translateY(60px);
+        transition: opacity 1s ease, transform 1s ease;
+
+        &.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    &__left {
+        animation-delay: 0.2s;
+    }
+
+    &__right {
+        animation-delay: 0.5s;
+    }
+
+    @keyframes fadeUp {
+        0% {
+            opacity: 0;
+            transform: translateY(40px);
+        }
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    // Bagian Kiri
+    &__left {
+        width: 644px;
+        height: 421px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 24px;
+    }
+
+    &__title {
+        font-family: $font-main;
+        font-weight: 600;
+        font-size: 50px;
+        line-height: 100%;
+        color: $black-alt;
+        white-space: normal;
+        word-break: keep-all;
+        margin-bottom: 22px;
+    }
+
+    &__desc {
+        font-family: $font-main;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 30px;
+        color: $gray;
+    }
+
+    &__ratings {
+        display: flex;
+        gap: 60px;
+        margin-top: 63px;
+    }
+
+    .support__rating {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: 142px;
+        height: 106px;
+
+        .stars {
+            display: flex;
+            gap: 6px;
+            color: #ffc728;
+            font-size: 18px;
+        }
+
+        .rating__text {
+            margin-top: 24px;
+            font-family: $font-main;
+            font-weight: 700;
+            font-size: 18px;
+            color: $black;
+        }
+
+        .rating__span {
+            font-weight: 400;
+        }
+
+        .rating__label {
+            font-family: $font-main;
+            font-weight: 500;
+            font-size: 18px;
+            color: $gray;
+        }
+    }
+
+    // Bagian Kanan
+    &__right {
+        width: 509px;
+        height: 411px;
+
+        .support__features {
+            display: flex;
+            gap: 21px;
+            margin-bottom: 47px;
+
+            .support__img {
+                background-color: $white;
+                width: 60px;
+                height: 60px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+
+                img {
+                    width: 30px;
+                }
+            }
+
+            h2 {
+                font-weight: 700;
+                font-size: 28px;
+                line-height: 100%;
+                color: $black-alt;
+                margin-bottom: 12px;
+            }
+        }
+    }
+
+    // Optimasi resolusi 1920px
+    @include screen1920 {
+        .container {
+            width: 1720px;
+        }
+
+        &__title {
+            font-size: 60px;
+        }
+
+        &__desc {
+            font-size: 18px;
+            line-height: 32px;
+        }
+
+        .support__features h2 {
+            font-size: 32px;
+        }
+
+        .support__features .support__img {
+            width: 70px;
+            height: 70px;
+
+            img {
+                width: 36px;
+            }
+        }
+    }
+}

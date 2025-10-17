@@ -1,0 +1,78 @@
+.background-blur {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -10;
+    pointer-events: none;
+}
+
+.blur-circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(150px);
+    opacity: 0.8;
+    backdrop-filter: blur(1000px);
+}
+
+/* Lingkaran 1 - pojok kiri atas */
+.circle1 {
+    width: 400px;
+    height: 400px;
+    background: #52bdaa;
+    top: -150px;
+    left: -150px;
+}
+
+/* Lingkaran 2 - kanan section hero */
+.circle2 {
+    width: 500px;
+    height: 500px;
+    background: $green-alt;
+    top: 300px;
+    right: -200px;
+}
+
+/* Lingkaran 3 - tengah section hero */
+.circle3 {
+    width: 300px;
+    height: 300px;
+    background: $white;
+    top: 450px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0.4;
+}
+
+/* Lingkaran 4 - atas tengah belakang navbar */
+.circle4 {
+    width: 350px;
+    height: 350px;
+    background: $pink-light;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0.5;
+}
+
+/* Lingkaran 5 - kanan atas section plan */
+.circle5 {
+    width: 500px;
+    height: 500px;
+    background: $green-alt;
+    top: 1300px;
+    right: -150px;
+    opacity: 0.6;
+}
+
+/* Lingkaran 6 - kiri bawah section features */
+.circle6 {
+    width: 400px;
+    height: 400px;
+    background: $pink-light;
+    bottom: -150px;
+    left: -100px;
+    opacity: 0.5;
+}

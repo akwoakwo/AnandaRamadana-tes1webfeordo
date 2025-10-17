@@ -1,0 +1,279 @@
+.hero {
+    position: relative;
+    top: 210px;
+
+    &__container {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    // Bagian Kiri
+    &__left {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__title {
+        font-size: 80px;
+        line-height: 90px;
+        font-weight: 700;
+        letter-spacing: 0;
+        color: $black-alt;
+        margin-bottom: 30px;
+    }
+
+    &__line {
+        height: 26px;
+        width: 479px;
+        margin-bottom: 30px;
+    }
+
+    &__desc {
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 30px;
+        color: $black;
+        max-width: 550px;
+        margin-bottom: 40px;
+    }
+
+    &__buttons {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .btn-primary {
+        background: $green-btn;
+        color: $white;
+        border: none;
+        border-radius: 40px;
+        width: 165px;
+        height: 62px;
+        font-size: 16px;
+        font-weight: 500;
+        padding: 20px 30px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+
+        &:hover {
+            background: darken($green-btn, 10%);
+        }
+    }
+
+    .btn-demo {
+        display: flex;
+        width: 190px;
+        height: 62px;
+        align-items: center;
+        gap: 14px;
+        background: none;
+        border: 2px solid transparent;
+        color: $black;
+        font-size: 18px;
+        font-weight: 500;
+        cursor: pointer;
+        border-radius: 40px;
+        transition: all 0.3s ease;
+        padding: 10px 20px;
+
+        &__icon {
+            width: 40px;
+            height: 40px;
+        }
+
+        &:hover {
+            opacity: 0.8;
+            border: 2px solid $black;
+        }
+    }
+
+    // Bagian Kanan
+    &__right {
+        position: relative;
+        height: auto;
+        right: 0;
+        display: flex;
+
+        .hero__main {
+            width: 410px;
+            height: auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero__img {
+            position: absolute;
+            z-index: 50;
+            border-radius: 10px;
+        }
+
+        .hero1 {
+            position: absolute;
+            width: 262px;
+            height: 78px;
+            top: 30px;
+            right: 330px;
+            background: $white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            padding: 10px 16px;
+            font-family: $font-main;
+            z-index: 60;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
+            .hero1__label {
+                font-size: 12px;
+                font-weight: 400;
+                color: #a9a7b6;
+                margin: 0;
+            }
+
+            .hero1__bottom {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                .hero1__price {
+                    font-size: 16px;
+                    font-weight: 500;
+                    color: $black;
+                }
+
+                .hero1__button {
+                    background-color: #52bd94;
+                    color: $white;
+                    border-radius: 40px;
+                    width: 64px;
+                    height: 28px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    font-size: 13px;
+                    font-weight: 500;
+                }
+            }
+
+            .hero1__line {
+                width: 100%;
+                height: 1px;
+                background-color: #eeeeee;
+                margin-top: 6px;
+            }
+        }
+
+        .hero2 {
+            width: 59.49px;
+            height: 59.49px;
+            top: 26px;
+            left: 385px;
+        }
+
+        .hero3 {
+            width: 40px;
+            height: 40px;
+            top: 173px;
+            right: 432px;
+            background-color: #4535af;
+            border-radius: 10px;
+            transform: rotate(-15deg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: $white;
+            font-size: 20px;
+            font-weight: bold;
+            z-index: 3;
+        }
+
+        .hero4 {
+            width: 146px;
+            height: 188px;
+            top: 290px;
+            left: 332px;
+        }
+
+        .hero5 {
+            width: 138px;
+            height: 70px;
+            top: 421px;
+            right: 351px;
+        }
+
+        .hero6 {
+            width: 40px;
+            height: 40px;
+            top: 510px;
+            left: 314px;
+        }
+    }
+
+    // --- Animasi Muncul Saat Page Load ---
+    opacity: 0;
+    transform: translateY(50px);
+    animation: heroFadeIn 1.2s ease-out forwards;
+
+    @keyframes heroFadeIn {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    // --- Floating Animation untuk Elemen Hias ---
+    .hero__img,
+    .hero1,
+    .hero3 {
+        &.float {
+            position: absolute;
+            animation: float 5s ease-in-out infinite;
+        }
+    }
+
+    // Variasi delay agar animasi tidak bersamaan
+    .hero1.float { animation-delay: 0s; }
+    .hero2.float { animation-delay: 1s; }
+    .hero3.float { animation-delay: 2s; }
+    .hero4.float { animation-delay: 3s; }
+    .hero5.float { animation-delay: 4s; }
+    .hero6.float { animation-delay: 5s; }
+
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-10px);
+        }
+    }
+
+    // --- Responsif untuk layar 1920px ---
+    @include screen1920 {
+        &__container {
+            max-width: 1600px;
+        }
+
+        &__title {
+            font-size: 90px;
+            line-height: 100px;
+        }
+
+        &__desc {
+            font-size: 20px;
+            line-height: 34px;
+        }
+
+        &__right {
+            .hero__main {
+                width: 480px;
+            }
+        }
+    }
+}

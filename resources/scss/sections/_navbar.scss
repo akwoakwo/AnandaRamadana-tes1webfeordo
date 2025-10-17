@@ -1,0 +1,94 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 130px;
+    z-index: 999;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+
+    &.scrolled {
+        background: $white;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(8px);
+    }
+
+    &__container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        max-width: 1200px;
+    }
+
+    &__logo {
+        color: $green-btn;
+        font-size: 50px;
+        font-weight: 600;
+        line-height: 30px;
+    }
+
+    // Menu Navbar
+    &__menu {
+        display: flex;
+        gap: 2rem;
+        list-style: none;
+
+        a {
+            font-size: 16px;
+            font-weight: 500;
+            color: $gray;
+            text-decoration: none;
+            line-height: 100%;
+            transition: color 0.3s ease;
+
+            &:hover {
+                color: darken($gray, 20%);
+            }
+
+            &.active {
+                color: $black;
+            }
+        }
+    }
+
+    // Button Login & Signup
+    &__buttons {
+        display: flex;
+        gap: 1rem;
+
+        .btn-login {
+            background: transparent;
+            border: none;
+            font-size: 16px;
+            font-weight: 500;
+            color: $gray;
+            cursor: pointer;
+            transition: color 0.3s ease;
+
+            &:hover {
+                color: $black;
+            }
+        }
+
+        .btn-signup {
+            background: $green-btn;
+            color: $white;
+            border: none;
+            border-radius: 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.3s ease;
+
+            &:hover {
+                background: darken($green-btn, 10%);
+            }
+        }
+    }
+}
